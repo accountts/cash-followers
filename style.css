@@ -1,0 +1,175 @@
+/* الإعدادات العامة */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Google Sans', 'Roboto', 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f8f9fa; /* لون خلفية أهدأ */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 850px; /* تقليل العرض قليلاً لجعل التصميم متماسكاً */
+  min-height: 450px;
+  border-radius: 24px; /* زوايا أكثر انسيابية */
+  border: 1px solid #dadce0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.card-content {
+  flex: 1;
+  padding: 48px;
+  display: flex;
+  gap: 40px; /* مسافة متوازنة بين القسمين */
+}
+
+/* القسم الأيسر: الهوية والعنوان */
+.left-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.logo {
+  width: 75px; /* حجم أصغر وأرشق للوجو */
+  height: auto;
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-size: 32px; /* خط أكبر للعنوان */
+  font-weight: 400;
+  color: #202124;
+  margin-bottom: 12px;
+}
+
+.subheading {
+  font-size: 16px;
+  color: #5f6368;
+  line-height: 1.5;
+}
+
+/* القسم الأيمن: الفورم والمدخلات */
+.right-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* توسيط الفورم رأسياً لملء الفراغ */
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  color: #202124;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px 15px;
+  font-size: 16px;
+  border: 1px solid #dadce0;
+  border-radius: 8px; /* زوايا أنعم للمدخلات */
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.2);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 32px;
+}
+
+.next-button {
+  background: #1a73e8;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 100px; /* زر بيضاوي عصري */
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.next-button:hover {
+  background: #1557b0;
+  box-shadow: 0 1px 3px rgba(60, 64, 67, 0.3);
+}
+
+/* الفوتر */
+.footer {
+  padding: 16px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.language-select {
+  border: none;
+  background: transparent;
+  font-size: 12px;
+  color: #5f6368;
+  cursor: pointer;
+}
+
+.footer-right {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-link {
+  color: #5f6368;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+/* استجابة الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .card-content {
+    flex-direction: column;
+    padding: 32px;
+    gap: 24px;
+  }
+  
+  .left-section, .right-section {
+    flex: none;
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
